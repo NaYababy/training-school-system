@@ -1,0 +1,1 @@
+dubboRequestFilter=filter.org.yu.common.dubbo.DubboRequestFilter

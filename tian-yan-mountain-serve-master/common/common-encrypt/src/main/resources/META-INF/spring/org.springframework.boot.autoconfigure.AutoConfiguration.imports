@@ -1,0 +1,2 @@
+org.yu.common.encrypt.config.EncryptorAutoConfiguration
+org.yu.common.encrypt.config.ApiDecryptAutoConfiguration

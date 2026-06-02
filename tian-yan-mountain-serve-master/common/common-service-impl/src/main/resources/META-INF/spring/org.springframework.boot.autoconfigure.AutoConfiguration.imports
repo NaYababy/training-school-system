@@ -1,0 +1,2 @@
+org.yu.common.core.service.impl.DictServiceImpl
+org.yu.common.core.service.impl.PermissionServiceImpl

@@ -1,0 +1,4 @@
+org.yu.common.web.config.FilterConfig
+org.yu.common.web.config.I18nConfig
+org.yu.common.web.config.UndertowConfig
+org.yu.common.web.config.ResourcesConfig
